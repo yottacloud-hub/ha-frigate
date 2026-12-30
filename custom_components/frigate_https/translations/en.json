@@ -1,0 +1,55 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Frigate",
+        "description": "Everything goes through Frigate's authenticated HTTPS port (8971).",
+        "data": {
+          "url": "HTTPS address",
+          "username": "Frigate username",
+          "password": "Password",
+          "verify_ssl": "Verify the certificate"
+        },
+        "data_description": {
+          "url": "For example https://192.0.2.10:8971",
+          "verify_ssl": "Only untick this if Frigate still uses its self-signed certificate."
+        }
+      },
+      "reconfigure": {
+        "title": "Frigate",
+        "description": "Everything goes through Frigate's authenticated HTTPS port (8971).",
+        "data": {
+          "url": "HTTPS address",
+          "username": "Frigate username",
+          "password": "Password",
+          "verify_ssl": "Verify the certificate"
+        },
+        "data_description": {
+          "url": "For example https://192.0.2.10:8971",
+          "verify_ssl": "Only untick this if Frigate still uses its self-signed certificate."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Frigate",
+        "description": "Frigate rejected the saved account. Enter it again.",
+        "data": {
+          "username": "Frigate username",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "https_required": "The address must start with https://",
+      "invalid_url": "Invalid address",
+      "invalid_certificate": "Certificate not trusted. Install a valid certificate in Frigate, or untick verification.",
+      "invalid_auth": "Username or password rejected",
+      "rate_limited": "Too many attempts: wait before trying again",
+      "cannot_connect": "Frigate cannot be reached at this address"
+    },
+    "abort": {
+      "already_configured": "This server is already configured",
+      "reauth_successful": "Connection restored",
+      "reconfigure_successful": "Configuration updated"
+    }
+  }
+}

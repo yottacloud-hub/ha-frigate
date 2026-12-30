@@ -1,0 +1,20 @@
+{
+  "domain": "frigate_https",
+  "name": "Frigate HTTPS",
+  "codeowners": [
+    "@yottacloud-hub"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "frontend",
+    "http",
+    "media_source",
+    "websocket_api"
+  ],
+  "documentation": "https://github.com/yottacloud-hub/ha-frigate",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/yottacloud-hub/ha-frigate/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

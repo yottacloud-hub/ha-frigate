@@ -1,0 +1,55 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Frigate",
+        "description": "Tout passe par le port HTTPS authentifié de Frigate (8971).",
+        "data": {
+          "url": "Adresse HTTPS",
+          "username": "Utilisateur Frigate",
+          "password": "Mot de passe",
+          "verify_ssl": "Vérifier le certificat"
+        },
+        "data_description": {
+          "url": "Par exemple https://192.0.2.10:8971",
+          "verify_ssl": "À décocher seulement si Frigate utilise encore son certificat auto-signé."
+        }
+      },
+      "reconfigure": {
+        "title": "Frigate",
+        "description": "Tout passe par le port HTTPS authentifié de Frigate (8971).",
+        "data": {
+          "url": "Adresse HTTPS",
+          "username": "Utilisateur Frigate",
+          "password": "Mot de passe",
+          "verify_ssl": "Vérifier le certificat"
+        },
+        "data_description": {
+          "url": "Par exemple https://192.0.2.10:8971",
+          "verify_ssl": "À décocher seulement si Frigate utilise encore son certificat auto-signé."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Frigate",
+        "description": "Frigate refuse le compte enregistré. Saisis-le de nouveau.",
+        "data": {
+          "username": "Utilisateur Frigate",
+          "password": "Mot de passe"
+        }
+      }
+    },
+    "error": {
+      "https_required": "L'adresse doit commencer par https://",
+      "invalid_url": "Adresse invalide",
+      "invalid_certificate": "Certificat non reconnu. Installe un certificat valide dans Frigate, ou décoche la vérification.",
+      "invalid_auth": "Utilisateur ou mot de passe refusé",
+      "rate_limited": "Trop de tentatives : attends un peu avant de réessayer",
+      "cannot_connect": "Frigate est injoignable à cette adresse"
+    },
+    "abort": {
+      "already_configured": "Ce serveur est déjà configuré",
+      "reauth_successful": "Connexion rétablie",
+      "reconfigure_successful": "Configuration mise à jour"
+    }
+  }
+}
